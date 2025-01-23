@@ -1,0 +1,122 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Jersey 15', sans-serif;
+    background: #0d1117; /* Dark background */
+    color: #c9d1d9; /* Light text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 400px;
+    width: 90%;
+    background: rgba(13, 17, 23, 0.95); /* Transparent dark background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.form-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #58a6ff; /* Cyber blue */
+}
+
+.form-header p {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #8b949e; /* Muted text */
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #c9d1d9; /* Light text */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #30363d; /* Border color */
+    border-radius: 5px;
+    background: #161b22; /* Input background */
+    color: #c9d1d9; /* Input text color */
+    outline: none;
+    transition: border-color 0.3s ease-in-out;
+}
+
+.input-group input:focus {
+    border-color: #58a6ff; /* Cyber blue focus */
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    color: #ffffff; /* White text */
+    background-color: #238636; /* Green button */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #2ea043; /* Lighter green hover */
+}
+
+/* Switch Links */
+.switch-form {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #8b949e; /* Muted text */
+}
+
+.switch-form a {
+    color: #58a6ff; /* Cyber blue link */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch-form a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .form-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .form-header p {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+
+    .input-group input {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+}

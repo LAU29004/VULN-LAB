@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap" rel="stylesheet">
+    <title>VULN LAB - Dashboard</title>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <h1>VULN LAB</h1>
+            </div>
+            <ul class="navbar-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Reports</a></li>
+                <li><a href="#">Settings</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </nav>
+
+        <!-- Dashboard Content -->
+        <main class="dashboard-content">
+            <!-- Header Section -->
+            <header class="dashboard-header">
+                <h2>Welcome, User!</h2>
+                <p>Your hacking toolkit is ready. Explore and analyze vulnerabilities.</p>
+            </header>
+
+            <!-- Widgets Section -->
+            <section class="widgets">
+                <div class="widget">
+                    <h3>Active Operations</h3>
+                    <p>4</p>
+                </div>
+                <div class="widget">
+                    <h3>Resolved Issues</h3>
+                    <p>27</p>
+                </div>
+                <div class="widget">
+                    <h3>New Vulnerabilities</h3>
+                    <p>12</p>
+                </div>
+            </section>
+
+            <!-- Activity Section -->
+            <section class="activity">
+                <h3>Recent Activity</h3>
+                <ul>
+                    <li>Executed SQL Injection on target 192.168.0.1.</li>
+                    <li>Discovered XSS vulnerability on example.com.</li>
+                    <li>Added a new target for reconnaissance.</li>
+                    <li>Resolved vulnerability in ecommerce-app. </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
